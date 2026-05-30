@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharma Messaging Intelligence</title>
+  <link rel="stylesheet" href="style.css?v=18" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>💊 Pharma Competitor Intelligence</h1>
+    <span class="phase">Phase 2 · NovoCare + Newsroom</span>
+  </header>
+
+  <nav class="backnav">
+    <a class="back-link" href="overview.html">← Back to Overview</a>
+  </nav>
+
+  <main>
+    <section class="search-box">
+      <input id="drugInput" type="text" placeholder="Drug (e.g. Ozempic)" value="Ozempic" />
+      <input id="compInput" type="text" placeholder="Competitor" value="Novo Nordisk" />
+      <button id="msgBtn">Scrape Messaging</button>
+    </section>
+
+    <p id="status" class="status"></p>
+
+    <!-- Messaging card gets rendered here -->
+    <section id="cardArea"></section>
+  </main>
+
+  <script src="messaging.js?v=2"></script>
+</body>
+</html>

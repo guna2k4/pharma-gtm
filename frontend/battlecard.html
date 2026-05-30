@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Battlecard</title>
+  <link rel="stylesheet" href="style.css?v=14" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>💊 Pharma Competitor Intelligence</h1>
+    <span class="phase">Sales Battlecard · field-ready</span>
+  </header>
+
+  <nav class="backnav">
+    <a class="back-link" href="overview.html">← Back to Overview</a>
+  </nav>
+
+  <main class="wide">
+    <section class="search-box">
+      <input id="drugInput" type="text" placeholder="Drug (e.g. Ozempic)" value="Ozempic" />
+      <button id="goBtn">Generate Battlecard</button>
+    </section>
+    <p id="status" class="status"></p>
+    <section id="content"></section>
+  </main>
+
+  <script src="ui.js?v=12"></script>
+  <script src="battlecard.js?v=6"></script>
+</body>
+</html>

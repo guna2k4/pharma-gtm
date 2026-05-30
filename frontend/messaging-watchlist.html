@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messaging Watchlist</title>
+  <link rel="stylesheet" href="style.css?v=12" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>💊 Pharma Competitor Intelligence</h1>
+    <span class="phase">Messaging Watchlist · all drugs</span>
+  </header>
+
+  <nav class="backnav">
+    <a class="back-link" href="overview.html">← Back to Overview</a>
+  </nav>
+
+  <main class="wide">
+    <section class="search-box">
+      <button id="refreshBtn">⟳ Refresh All</button>
+      <span id="status" class="status"></span>
+    </section>
+    <section id="grid" class="card-grid"></section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <button id="modalClose" class="modal-close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="messaging-watchlist.js"></script>
+</body>
+</html>

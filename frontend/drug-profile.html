@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drug Intelligence Profile — Beta</title>
+  <link rel="stylesheet" href="style.css?v=18" />
+</head>
+<body>
+  <header class="topbar dash-topbar">
+    <h1>💊 Drug Intelligence Profile
+      <span class="dash-sub">— KOL · Influence · Live Activity</span>
+      <span class="beta-tag">BETA</span>
+    </h1>
+    <span class="dash-date" id="dashDate"></span>
+  </header>
+
+  <nav class="backnav">
+    <a class="back-link" href="overview.html">← Back to Overview</a>
+  </nav>
+
+  <main class="dash">
+    <section class="search-box">
+      <input id="drugInput" type="text" placeholder="Drug (e.g. Ozempic)" value="Ozempic" />
+      <button id="goBtn">Build Profile</button>
+    </section>
+    <p id="status" class="status"></p>
+    <section id="content"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script src="ui.js?v=15"></script>
+  <script src="drug-profile.js?v=5"></script>
+</body>
+</html>

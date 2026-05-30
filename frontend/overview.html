@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Competitor Intelligence Dashboard</title>
+  <link rel="stylesheet" href="style.css?v=18" />
+</head>
+<body>
+  <header class="topbar dash-topbar">
+    <h1>💊 Pharma Competitor Intelligence <span class="dash-sub">— Verified GTM Data</span></h1>
+    <span class="dash-date" id="dashDate"></span>
+  </header>
+
+  <nav class="tabs">
+    <a class="tab active" href="overview.html">Overview</a>
+    <a class="tab" href="battlecard.html">Battlecard</a>
+    <a class="tab" href="index.html">Market Access</a>
+    <a class="tab" href="watchlist.html">Watchlist</a>
+    <a class="tab" href="messaging.html">Messaging</a>
+    <a class="tab" href="messaging-watchlist.html">Msg Watchlist</a>
+    <a class="tab" href="hiring.html">Hiring</a>
+    <a class="tab" href="regulatory.html">Regulatory</a>
+    <a class="tab" href="drug-profile.html">KOL Profile</a>
+  </nav>
+
+  <main class="dash">
+    <section class="search-box">
+      <input id="drugInput" type="text" placeholder="Drug (e.g. Ozempic)" value="Ozempic" />
+      <button id="goBtn">Load Dashboard</button>
+    </section>
+    <p id="status" class="status"></p>
+    <section id="content"></section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script src="ui.js?v=15"></script>
+  <script src="overview.js?v=16"></script>
+</body>
+</html>

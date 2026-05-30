@@ -1,0 +1,37 @@
+# Secrets — never commit
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Runtime data (snapshots, history, cached scrapes)
+data/
+backend/data/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*.log
+
+# Claude / local agent state
+.claude/
+
+# Build artifacts
+dist/
+build/
+node_modules/
